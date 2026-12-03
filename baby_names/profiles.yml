@@ -1,6 +1,6 @@
 baby_names:
   outputs:
-    dev: 
+    dev:
       type: duckdb
-      path: '../data/baby_names.db'
+      path: "{{ env_var('DBT_DUCKDB_PATH', '../data/baby_names.db') }}"
   target: dev
