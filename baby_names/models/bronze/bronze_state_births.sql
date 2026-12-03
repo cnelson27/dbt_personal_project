@@ -1,6 +1,6 @@
 SELECT 
     _year AS year
-    , state AS state_name
+    , state AS state_abbreviation
     , sex
     , births
 FROM 

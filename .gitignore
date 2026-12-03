@@ -6,3 +6,12 @@ logs/
 dbt_modules/
 
 dbt-venv/
+
+# Local environment variables; keep the placeholder template shareable.
+.env
+.env.*
+!.env.example
+
+# Locally generated DuckDB databases
+/data/*.db
+/data/*.duckdb
